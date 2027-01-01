@@ -44,21 +44,23 @@ Output: 2
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.3 MB  
-**Submitted:** 2027-01-01T11:16:40.992Z  
+**Runtime:** 11 ms (beats 56.08%)  
+**Memory:** 21.9 MB (beats 10.41%)  
+**Submitted:** 2027-01-01T13:50:57.088Z  
 
 ```py
 class Solution:
     def majorityElement(self, nums: list[int]) -> int:
+        maj=None
         count=0
         n=len(nums)
-        for i in range(n):
-            for j in range(i,n):
-                if nums[i]==nums[j]:
-                    count+=1
-        if count>=n/2:
-            return nums[i]
+        for i in nums:
+            if count==0:
+                maj=i
+            count+=1 if i==maj else -1
+        if nums.count(maj)>n//2:
+            return maj
+        return -1
 ```
 
 ---
