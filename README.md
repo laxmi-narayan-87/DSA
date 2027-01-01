@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-620-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-621-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2027--01--01-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **210** |
+| 🟢 Easy | **211** |
 | 🟡 Medium | **408** |
 | 🔴 Hard | **2** |
-| **Total** | **620** |
+| **Total** | **621** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Python | **429** |
+| Python | **430** |
 | SQL | **129** |
 | C++ | **36** |
 | Java | **24** |
@@ -55,30 +55,3 @@
 *Last updated: 2027-01-01* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0169-majority-element](https://github.com/laxmi-narayan-87/DSA/tree/main/Python3/Easy/0169-majority-element/) | Easy |
-## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0169-majority-element](https://github.com/laxmi-narayan-87/DSA/tree/main/Python3/Easy/0169-majority-element/) | Easy |
-## Divide and Conquer
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0169-majority-element](https://github.com/laxmi-narayan-87/DSA/tree/main/Python3/Easy/0169-majority-element/) | Easy |
-## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0169-majority-element](https://github.com/laxmi-narayan-87/DSA/tree/main/Python3/Easy/0169-majority-element/) | Easy |
-## Counting
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0169-majority-element](https://github.com/laxmi-narayan-87/DSA/tree/main/Python3/Easy/0169-majority-element/) | Easy |
-## Boyer–Moore Majority Vote Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0169-majority-element](https://github.com/laxmi-narayan-87/DSA/tree/main/Python3/Easy/0169-majority-element/) | Easy |
-<!---LeetCode Topics End-->
