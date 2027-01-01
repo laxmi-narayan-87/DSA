@@ -55,3 +55,18 @@
 *Last updated: 2027-01-01* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/laxmi-narayan-87/DSA/tree/main/Python3/Medium/0053-maximum-subarray/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/laxmi-narayan-87/DSA/tree/main/Python3/Medium/0053-maximum-subarray/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/laxmi-narayan-87/DSA/tree/main/Python3/Medium/0053-maximum-subarray/) | Medium |
+<!---LeetCode Topics End-->
