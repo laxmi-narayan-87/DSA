@@ -1,10 +1,12 @@
 class Solution:
     def majorityElement(self, nums: list[int]) -> int:
+        maj=None
         count=0
         n=len(nums)
-        for i in range(n):
-            for j in range(i,n):
-                if nums[i]==nums[j]:
-                    count+=1
-        if count>=n/2:
-            return nums[i]
+        for i in nums:
+            if count==0:
+                maj=i
+            count+=1 if i==maj else -1
+        if nums.count(maj)>n//2:
+            return maj
+        return -1
